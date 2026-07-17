@@ -1,0 +1,33 @@
+.env
+.env.*
+!.env.example
+
+# Java
+server/target/
+*.class
+
+# Node
+client/node_modules/
+client/dist/
+npm-debug.log*
+
+# Runtime data
+data/
+uploads/
+server/data/
+postgres-data/
+redis-data/
+minio-data/
+qdrant-data/
+
+# Private learning notes (not part of the public portfolio)
+docs/INTERVIEW_GUIDE.md
+private-notes/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
